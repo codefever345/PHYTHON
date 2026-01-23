@@ -1,0 +1,9 @@
+old=0
+cur=1
+print(0)
+print(1)
+for i in range(5)
+    new=cur+old
+    print(new)
+    old=cur
+    cur=new

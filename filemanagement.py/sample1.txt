@@ -1,0 +1,8 @@
+8.	Write a program to 
+encrypt/decrypt a file using a substitution ciph
+er. In this, each character read from the source 
+file is substituted by a corresponding p
+redetermined character and this character
+ is written to a target file. Fo
+r example, if the character ‘A’ i
+s read from the source file and if it 
